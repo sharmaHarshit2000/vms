@@ -17,21 +17,32 @@ A lightweight, scalable Video Management System (VMS) that accepts multiple vide
 
 ---
 
+## 🌍 Live Links
+
+- 🔗 **Backend (Render)**: [https://vms-nl3n.onrender.com/](https://vms-nl3n.onrender.com/)
+- 🔗 **Frontend (Vercel)**: [https://vms-jade-sigma.vercel.app/](https://vms-jade-sigma.vercel.app/)
+
+---
+
 ## 📂 Folder Structure
 
 ```
 project-root/
 ├── backend/
-│   ├── main.py
-│   ├── stream_manager.py
-│   ├── ai_models.py
-│   └── sample_videos/
-│       ├── cam1.mp4
-│       ├── cam2.mp4
-│       └── cam3.mp4
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── stream_manager.py
+│   │   ├── ai_models.py
+│   │   └── routes.py
+│   ├── sample_videos/
+│   │   ├── cam1.mp4
+│   │   ├── cam2.mp4
+│   │   └── cam3.mp4
+│   └── requirements.txt
 ├── frontend/
 │   ├── index.html
 │   ├── vite.config.js
+│   ├── .env
 │   └── src/
 │       ├── App.jsx
 │       ├── main.jsx
@@ -49,13 +60,13 @@ project-root/
 
 ```bash
 cd backend
-pip install fastapi uvicorn opencv-python
+pip install -r requirements.txt
 ```
 
-**Start the backend server:**
+**Start the backend server locally:**
 
 ```bash
-uvicorn main:app --reload
+uvicorn app.main:app --reload
 ```
 
 ### ✅ Frontend (React + Vite)
@@ -67,7 +78,7 @@ cd frontend
 npm install
 ```
 
-**Run development server:**
+**Run the frontend dev server:**
 
 ```bash
 npm run dev
@@ -114,28 +125,28 @@ cam2
 
 ---
 
-## 🧪 Testing
+## 🧪 Testing Instructions
 
-- Add your `.mp4` video files to `backend/sample_videos/`
-- Start each stream via:
-  ```
-  GET http://localhost:8000/start-stream/cam1
-  GET http://localhost:8000/start-stream/cam2
-  ```
-- Visit dashboard at `http://localhost:5173`
+1. Place `.mp4` files inside: `backend/sample_videos/`
+2. Start each stream by visiting:
 
----
+```
+GET https://vms-nl3n.onrender.com/start-stream/cam1
+GET https://vms-nl3n.onrender.com/start-stream/cam2
+GET https://vms-nl3n.onrender.com/start-stream/cam3
+```
 
-## 📦 Deployment (Optional)
+3. Visit the frontend dashboard:
+   [https://vms-jade-sigma.vercel.app/](https://vms-jade-sigma.vercel.app/)
 
-- Host Backend on **Render** or **EC2**
-- Host Frontend on **Vercel** or **Netlify**
-- Make sure both are **publicly accessible**
+4. Confirm that the camera cards and model outputs are displayed.
 
 ---
 
-## 👨‍💻 Author
+## 📦 Deployment
 
-Harshit Sharma  
-Assignment Project – VMS + AI  
-2025
+- ✅ **Backend** hosted on **Render**
+- ✅ **Frontend** hosted on **Vercel**
+- ✅ Publicly accessible, no login required
+
+---
