@@ -1,0 +1,4 @@
+- Push frontend code to GitHub
+- Go to AWS Amplify > New App > From GitHub
+- Connect and select repo & branch
+- Use `npm run dev` as build command

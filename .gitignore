@@ -1,0 +1,25 @@
+# === Frontend ===
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/.vite/
+
+# === Backend ===
+backend/__pycache__/
+backend/.env
+backend/.DS_Store
+backend/.pytest_cache/
+backend/venv/
+backend/env/
+backend/sample_videos/
+backend/node_modules/  # Only needed if you're doing anything JS-related in backend
+
+# === General ===
+*.log
+*.pyc
+*.pyo
+*.pyd
+*.swp
+.env
+.DS_Store
+Thumbs.db
